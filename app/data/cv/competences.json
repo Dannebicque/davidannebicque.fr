@@ -4,11 +4,11 @@
       "nom": "Recherche",
       "competences": [
         "Automatique et informatique industrielle",
-        "Industrie 4.0 et jumeaux numériques",
-        "Vérification formelle",
-        "GRAFCET",
-        "Aide à la décision",
-        "Analyse de données",
+        "Systèmes à événements discrets",
+        "Synthèse de contrôleurs logiques",
+        "GRAFCET et IEC 61131-3",
+        "Jumeaux numériques",
+        "Coopération homme-machine",
         "Learning analytics"
       ]
     },

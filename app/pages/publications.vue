@@ -1,9 +1,9 @@
 <template>
   <div class="space-y-16">
     <PageHero eyebrow="Publications" title="Travaux de recherche et productions scientifiques.">
-      Mes travaux portent sur l'automatique et l'industrie 4.0, la vérification formelle, les données et l'aide à la
-      décision, ainsi que sur les learning analytics et les environnements d'apprentissage. Les références viennent de
-      l'archive ouverte HAL.
+      Mes travaux portent sur la synthèse de contrôleurs logiques, les jumeaux numériques et l'interopérabilité
+      industrielle, la coopération homme-machine, ainsi que sur l'enseignement de l'automatique. Les références
+      viennent de l'archive ouverte HAL.
     </PageHero>
 
     <section aria-labelledby="biblio-title">
@@ -36,7 +36,12 @@
                   <template v-else>{{ author }}</template><template v-if="i < pub.authors.length - 1">, </template>
                 </template>
               </p>
-              <p v-if="pub.venue" class="mt-1 text-sm italic text-muted">{{ pub.venue }}</p>
+              <p v-if="pub.venue || pub.details || pub.doi" class="mt-1 text-sm text-muted">
+                <span v-if="pub.venue" class="italic">{{ pub.venue }}</span><template v-if="pub.venue && pub.details">, </template>{{ pub.details }}<template v-if="pub.doi">
+                  ·
+                  <ExtLink :href="`https://doi.org/${pub.doi}`" class="link">DOI<span class="sr-only"> de {{ pub.title }}</span></ExtLink>
+                </template>
+              </p>
             </li>
           </ul>
         </section>
@@ -51,6 +56,8 @@ interface Publication {
   title: string
   authors: string[]
   venue: string
+  details: string
+  doi: string
   year: string
   url: string
   type: string
@@ -72,7 +79,7 @@ const byYear = computed(() => {
 
 usePageSeo({
   title: 'Publications',
-  description: "Publications scientifiques de David Annebicque : automatique, industrie 4.0, vérification formelle, aide à la décision et learning analytics.",
+  description: "Publications scientifiques de David Annebicque : synthèse de contrôleurs logiques, jumeaux numériques, interopérabilité industrielle et coopération homme-machine.",
   path: '/publications'
 })
 </script>

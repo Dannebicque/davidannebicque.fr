@@ -8,9 +8,9 @@
           Je conçois des systèmes fiables et des outils web qui <span class="hl">servent vraiment</span>.
         </h1>
         <p class="max-w-prose text-lg text-muted">
-          Chercheur en automatique et industrie 4.0, je travaille sur la fiabilité des systèmes et la valeur des données.
-          Développeur Symfony et Vue, je construis aussi des applications métiers et des plateformes pédagogiques,
-          publiées en open source.
+          Chercheur en automatique au CReSTIC, je travaille sur la synthèse de contrôleurs corrects par construction et
+          sur les jumeaux numériques de systèmes de production. Développeur Symfony et Vue, je construis aussi des
+          applications métiers et des plateformes pédagogiques, publiées en open source.
         </p>
         <ul class="flex flex-wrap gap-2" aria-label="Domaines">
           <li v-for="t in tags" :key="t" class="tag">{{ t }}</li>
@@ -57,13 +57,13 @@
       aria-labelledby="recherche-title"
       class="rounded-3xl border border-line bg-panel p-8 sm:p-12"
     >
-      <p class="eyebrow">Recherche</p>
+      <p class="eyebrow">Recherche · CReSTIC</p>
       <h2 id="recherche-title" class="mt-2 max-w-3xl text-3xl font-bold sm:text-4xl">
-        Des systèmes industriels aux données : rendre le complexe fiable.
+        De la synthèse de contrôleurs aux jumeaux numériques.
       </h2>
       <p class="mt-5 max-w-prose text-lg text-muted">
-        Mon parcours de chercheur vient de l'automatique et de l'informatique industrielle. Il nourrit trois axes,
-        qui se prolongent dans mes outils open source.
+        Je mène mes recherches au CReSTIC, à l'Université de Reims Champagne-Ardenne, en automatique et en
+        informatique industrielle. Trois axes, que l'on retrouve dans mes publications et dans mes outils open source.
       </p>
       <div class="mt-10 grid gap-10 md:grid-cols-3">
         <article v-for="r in researchAreas" :key="r.title" class="space-y-4">
@@ -72,6 +72,10 @@
           </span>
           <h3 class="text-xl font-bold">{{ r.title }}</h3>
           <p class="text-muted">{{ r.description }}</p>
+          <p v-if="r.to || r.href">
+            <NuxtLink v-if="r.to" :to="r.to" class="link">{{ r.linkLabel }}</NuxtLink>
+            <ExtLink v-else :href="r.href!" class="link">{{ r.linkLabel }}</ExtLink>
+          </p>
         </article>
       </div>
       <div class="mt-10 flex flex-wrap gap-x-8 gap-y-3">
@@ -95,6 +99,7 @@
 </template>
 
 <script setup lang="ts">
+import type { Component } from 'vue'
 import {
   AcademicCapIcon,
   ArrowRightIcon,
@@ -107,27 +112,40 @@ import {
 import projectsData from '~/data/projects.json'
 import { site } from '~/data/site'
 
-const tags = ['Industrie 4.0', 'Vérification formelle', 'Data', 'Symfony', 'Vue.js', 'Accessibilité']
+const tags = ['Industrie 4.0', 'Jumeaux numériques', 'Synthèse de contrôleurs', 'Symfony', 'Vue.js', 'Accessibilité']
 
 const featured = projectsData.projects.filter((p) => p.featured)
 
-const researchAreas = [
+interface ResearchArea {
+  title: string
+  description: string
+  icon: Component
+  linkLabel?: string
+  to?: string
+  href?: string
+}
+
+const researchAreas: ResearchArea[] = [
   {
-    title: 'Industrie 4.0 et jumeaux numériques',
+    title: 'Synthèse de contrôleurs corrects par construction',
     description:
-      'Modèles, supervision et commande des systèmes de production : relier le système réel à sa représentation numérique pour le concevoir, le simuler et le superviser.',
-    icon: CpuChipIcon
+      "Systèmes à événements discrets, théorie du contrôle supervisé, programmation par contraintes : concevoir des contrôleurs logiques dont les propriétés sont garanties dès la conception, jusqu'au code ST (IEC 61131-3) généré depuis GRAFCET. J'explore aussi l'apprentissage par renforcement.",
+    icon: ShieldCheckIcon,
+    linkLabel: 'SFC Editor, éditeur de GRAFCET',
+    to: '/realisations'
   },
   {
-    title: 'Vérification formelle',
+    title: 'Jumeaux numériques et industrie 4.0',
     description:
-      "Spécifier un comportement avec précision, puis vérifier qu'il respecte ses propriétés avant de le déployer. C'est l'esprit de SFC Editor, éditeur et validateur de GRAFCET.",
-    icon: ShieldCheckIcon
+      "Benchmark collaboratif et itératif de jumeaux numériques, collecte unifiée de données et interopérabilité des systèmes de production (normalisation ou médiation), dans le cadre du projet ANR DT4CPS.",
+    icon: CpuChipIcon,
+    linkLabel: 'Le projet ANR DT4CPS',
+    href: 'https://anr.fr/Projet-ANR-23-CE10-0010'
   },
   {
-    title: 'Données et aide à la décision',
+    title: 'Humain, données et décision',
     description:
-      "Exploiter les traces des systèmes de production et des parcours d'apprentissage pour éclairer la décision et favoriser la coopération entre l'humain et la machine, thème de ma thèse.",
+      "Ma thèse portait sur l'aide à la décision et la coopération homme-machine dans le contrôle du trafic aérien. Je la prolonge par les modèles de données et, côté enseignement, par la découverte de l'automatique avec HOME I/O et FACTORY I/O.",
     icon: CircleStackIcon
   }
 ]
@@ -152,7 +170,7 @@ const focusAreas = [
 
 usePageSeo({
   title: 'Accueil',
-  description: "David Annebicque, enseignant-chercheur à l'IUT de Troyes : automatique, industrie 4.0, vérification formelle et données, et développeur web Symfony, Vue et Nuxt. Recherche, réalisations, enseignements et contact.",
+  description: "David Annebicque, enseignant-chercheur à l'IUT de Troyes et au CReSTIC : synthèse de contrôleurs, jumeaux numériques, industrie 4.0, et développeur web Symfony, Vue et Nuxt. Recherche, réalisations, enseignements et contact.",
   path: '/'
 })
 
@@ -168,7 +186,8 @@ useHead({
         image: `${site.url}/images/portrait.png`,
         jobTitle: 'Maître de conférences',
         worksFor: { '@type': 'CollegeOrUniversity', name: 'IUT de Troyes, Université de Reims Champagne-Ardenne' },
-        knowsAbout: ['Automatique', 'Industrie 4.0', 'Vérification formelle', 'Jumeaux numériques', 'Aide à la décision', 'Symfony', 'Vue.js', 'Accessibilité numérique', 'Learning analytics'],
+        affiliation: { '@type': 'Organization', name: 'CReSTIC, Université de Reims Champagne-Ardenne' },
+        knowsAbout: ['Automatique', 'Systèmes à événements discrets', 'Synthèse de contrôleurs logiques', 'GRAFCET', 'Jumeaux numériques', 'Industrie 4.0', 'Coopération homme-machine', 'Symfony', 'Vue.js', 'Accessibilité numérique'],
         sameAs: [site.github, site.linkedin]
       })
     }
