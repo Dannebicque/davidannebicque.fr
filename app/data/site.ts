@@ -10,6 +10,7 @@ export const site = {
 
 export const navigation = [
   { text: 'Accueil', to: '/' },
+  { text: 'Recherche', to: '/recherche' },
   { text: 'Réalisations', to: '/realisations' },
   { text: 'Enseignements', to: '/enseignements' },
   { text: 'Publications', to: '/publications' },

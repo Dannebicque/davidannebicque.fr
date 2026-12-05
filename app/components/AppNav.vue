@@ -1,7 +1,7 @@
 <template>
   <header class="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur print:hidden">
     <div class="container-page flex h-16 items-center justify-between gap-4">
-      <NuxtLink to="/" class="group flex items-center gap-3 font-display text-lg font-bold" aria-label="David Annebicque, accueil">
+      <NuxtLink to="/" class="group flex flex-none items-center gap-3 whitespace-nowrap font-display text-lg font-bold" aria-label="David Annebicque, accueil">
         <span class="h-7 w-7 -rotate-6 rounded-lg bg-surface transition motion-safe:group-hover:rotate-6" aria-hidden="true"></span>
         <span>David Annebicque</span>
       </NuxtLink>
@@ -11,7 +11,7 @@
           <li v-for="item in navigation" :key="item.to">
             <NuxtLink
               :to="item.to"
-              class="nav-link rounded-full px-3.5 py-2 text-[0.95rem] font-medium text-muted hover:text-fg"
+              class="nav-link rounded-full px-2.5 py-2 text-[0.95rem] font-medium text-muted hover:text-fg xl:px-3.5"
             >
               {{ item.text }}
             </NuxtLink>

@@ -4,7 +4,7 @@ import { expect, test, type Page } from '@playwright/test'
 const hydrated = (page: Page) =>
   page.waitForFunction(() => (window as unknown as { useNuxtApp?: () => { isHydrating: boolean } }).useNuxtApp?.().isHydrating === false)
 
-const pages = ['/', '/realisations/', '/enseignements/', '/publications/', '/cv/', '/contact/', '/mentions-legales/', '/accessibilite/']
+const pages = ['/', '/recherche/', '/realisations/', '/enseignements/', '/publications/', '/cv/', '/contact/', '/mentions-legales/', '/accessibilite/']
 
 test.describe('structure et SEO de chaque page', () => {
   for (const route of pages) {
@@ -62,6 +62,17 @@ test.describe('menu mobile', () => {
   })
 })
 
+test.describe('en-tête à 1024 px', () => {
+  test.use({ viewport: { width: 1024, height: 700 } })
+
+  test('le nom du site reste sur une ligne et la barre ne déborde pas', async ({ page }) => {
+    await page.goto('/recherche/')
+    const brand = page.getByRole('link', { name: 'David Annebicque, accueil' })
+    expect((await brand.boundingBox())?.height).toBeLessThan(40)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+  })
+})
+
 test('le thème sombre se bascule et persiste', async ({ page }) => {
   await page.goto('/')
   const toggle = page.getByRole('button', { name: 'Thème sombre' })
@@ -111,6 +122,18 @@ test('le CV mentionne les responsabilités récentes, l\'encadrement doctoral et
   await expect(page.getByRole('heading', { name: /Expert étranger pour la HES-SO/ })).toBeVisible()
 })
 
+test('la page Recherche relie le fil rouge, les thèses et les publications', async ({ page }) => {
+  await page.goto('/recherche/')
+  for (const h of ['Synthèse de contrôleurs corrects par construction', 'Données, jumeaux numériques et industrie 4.0', "L'humain et l'apprentissage"]) {
+    await expect(page.getByRole('heading', { level: 2, name: h })).toBeVisible()
+  }
+  for (const doctorant of ['Mathieu Roisin', 'Raphaël Coupat', 'Dimitri Renard', 'Yuhan Chen', 'Arthur Gambo']) {
+    await expect(page.getByText(doctorant, { exact: true }).first()).toBeVisible()
+  }
+  await expect(page.locator('a[href^="https://hal.science/hal-"]').first()).toBeVisible()
+  await expect(page.getByRole('navigation', { name: 'Principal' }).getByRole('link', { name: 'Recherche' })).toHaveAttribute('aria-current', 'page')
+})
+
 test('la page 404 renvoie le bon statut', async ({ page }) => {
   const response = await page.goto('/cette-page-nexiste-pas/')
   expect(response?.status()).toBe(404)
@@ -119,7 +142,7 @@ test('la page 404 renvoie le bon statut', async ({ page }) => {
 
 test('sitemap, robots et ressources statiques', async ({ request }) => {
   const sitemap = await (await request.get('/sitemap.xml')).text()
-  for (const p of ['/cv', '/contact', '/realisations', '/accessibilite']) expect(sitemap).toContain(`https://davidannebicque.fr${p}`)
+  for (const p of ['/cv', '/contact', '/recherche', '/realisations', '/accessibilite']) expect(sitemap).toContain(`https://davidannebicque.fr${p}`)
   expect(sitemap).not.toContain('/merci')
   expect((await request.get('/robots.txt')).ok()).toBe(true)
   for (const f of ['/og.png', '/david-annebicque-cv.pdf', '/images/portrait.png']) {

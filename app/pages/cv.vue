@@ -37,7 +37,9 @@
     </section>
 
     <section aria-labelledby="enc-title">
-      <SectionHeading id="enc-title" eyebrow="Recherche" title="Encadrement doctoral" />
+      <SectionHeading id="enc-title" eyebrow="Recherche" title="Encadrement doctoral">
+        <NuxtLink to="/recherche" class="link whitespace-nowrap">Mon activité de recherche</NuxtLink>
+      </SectionHeading>
       <ul class="mt-8 border-t border-line">
         <li
           v-for="t in encadrement.theses"

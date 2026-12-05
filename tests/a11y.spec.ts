@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
-const routes = ['/', '/realisations/', '/enseignements/', '/publications/', '/cv/', '/contact/', '/merci/', '/mentions-legales/', '/accessibilite/']
+const routes = ['/', '/recherche/', '/realisations/', '/enseignements/', '/publications/', '/cv/', '/contact/', '/merci/', '/mentions-legales/', '/accessibilite/']
 
 for (const scheme of ['light', 'dark'] as const) {
   test.describe(`axe WCAG 2.2 AA · thème ${scheme}`, () => {

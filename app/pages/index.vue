@@ -79,6 +79,7 @@
         </article>
       </div>
       <div class="mt-10 flex flex-wrap gap-x-8 gap-y-3">
+        <NuxtLink to="/recherche" class="link">Toute ma recherche</NuxtLink>
         <NuxtLink to="/publications" class="link">Mes publications</NuxtLink>
         <NuxtLink to="/realisations" class="link">Les outils associés</NuxtLink>
       </div>
@@ -157,17 +158,17 @@ const researchAreas: ResearchArea[] = [
     to: '/realisations'
   },
   {
-    title: 'Jumeaux numériques et industrie 4.0',
+    title: 'Données, jumeaux numériques et industrie 4.0',
     description:
-      "Benchmark collaboratif et itératif de jumeaux numériques, collecte unifiée de données et interopérabilité des systèmes de production (normalisation ou médiation), dans le cadre du projet ANR DT4CPS.",
+      "Brancher un jumeau numérique sur des systèmes de production existants, faire circuler des données qui ont du sens (normalisation ou médiation) et aider au diagnostic, avec Renault, Prosyst et dans le projet ANR DT4CPS.",
     icon: CpuChipIcon,
     linkLabel: 'Le projet ANR DT4CPS',
     href: 'https://anr.fr/Projet-ANR-23-CE10-0010'
   },
   {
-    title: 'Humain, données et décision',
+    title: "L'humain et l'apprentissage",
     description:
-      "Ma thèse portait sur l'aide à la décision et la coopération homme-machine dans le contrôle du trafic aérien. Je la prolonge par les modèles de données et, côté enseignement, par la découverte de l'automatique avec HOME I/O et FACTORY I/O.",
+      "Ma thèse portait sur l'aide à la décision et la coopération homme-machine dans le contrôle du trafic aérien. Je la prolonge en mettant la simulation et le jumeau numérique au service de l'apprentissage, avec HOME I/O et FACTORY I/O.",
     icon: CircleStackIcon
   }
 ]
