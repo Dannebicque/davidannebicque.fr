@@ -21,6 +21,7 @@
           <p class="eyebrow">{{ e.periode }}</p>
           <h3 class="mt-2 text-2xl font-bold">{{ e.poste }}</h3>
           <p class="text-muted">{{ e.etablissement }}</p>
+          <p v-if="e.description" class="mt-3 max-w-2xl">{{ e.description }}</p>
           <ul v-if="e.responsabilites?.length" class="mt-5 max-w-2xl">
             <li
               v-for="r in e.responsabilites"
@@ -33,6 +34,48 @@
           </ul>
         </li>
       </ol>
+    </section>
+
+    <section aria-labelledby="enc-title">
+      <SectionHeading id="enc-title" eyebrow="Recherche" title="Encadrement doctoral" />
+      <ul class="mt-8 border-t border-line">
+        <li
+          v-for="t in encadrement.theses"
+          :key="t.doctorant"
+          class="grid gap-x-8 gap-y-2 border-b border-line py-6 md:grid-cols-[12rem_minmax(0,1fr)]"
+        >
+          <div>
+            <p class="font-display text-lg font-bold">{{ t.doctorant }}</p>
+            <p class="font-mono text-sm text-muted">{{ t.periode }}</p>
+            <p class="mt-2 inline-flex items-center gap-1.5 rounded-full border border-fg px-2.5 py-0.5 text-xs font-semibold">
+              <span class="h-1.5 w-1.5 rounded-full bg-surface" aria-hidden="true"></span>
+              <span class="sr-only">Statut : </span>{{ t.statut }}
+            </p>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold">{{ t.titre }}</h3>
+            <p class="mt-1 text-muted">{{ t.cadre }}</p>
+            <p class="mt-1 text-sm text-muted">Direction : {{ t.direction }}</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="ray-title">
+      <SectionHeading id="ray-title" eyebrow="Rayonnement" title="Expertise, relectures et organisation" />
+      <ul class="mt-8 border-t border-line">
+        <li
+          v-for="r in rayonnement.items"
+          :key="r.titre"
+          class="grid gap-x-8 gap-y-1 border-b border-line py-5 md:grid-cols-[10rem_minmax(0,1fr)]"
+        >
+          <p class="font-mono text-sm text-muted">{{ r.periode }}</p>
+          <div>
+            <h3 class="text-lg font-bold">{{ r.titre }}</h3>
+            <p class="text-muted">{{ r.detail }}</p>
+          </div>
+        </li>
+      </ul>
     </section>
 
     <section aria-labelledby="comp-title">
@@ -81,13 +124,15 @@
 <script setup lang="ts">
 import { ArrowDownTrayIcon } from '@heroicons/vue/24/outline'
 import competences from '~/data/cv/competences.json'
+import encadrement from '~/data/cv/encadrement.json'
+import rayonnement from '~/data/cv/rayonnement.json'
 import experiences from '~/data/cv/experience.json'
 import formations from '~/data/cv/formation.json'
 import social from '~/data/cv/social.json'
 
 usePageSeo({
   title: 'CV',
-  description: "Curriculum vitae de David Annebicque : maître de conférences, responsabilités pédagogiques, compétences en développement web et parcours académique.",
+  description: "Curriculum vitae de David Annebicque : maître de conférences, directeur adjoint de l'IUT de Troyes, référent du GT IA de l'ADIUT, encadrement doctoral, recherche en automatique et développement web.",
   path: '/cv'
 })
 </script>

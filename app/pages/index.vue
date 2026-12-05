@@ -84,6 +84,28 @@
       </div>
     </section>
 
+    <!-- Transformation numérique -->
+    <section aria-labelledby="usage-title">
+      <p class="eyebrow">Transformation numérique</p>
+      <h2 id="usage-title" class="mt-2 max-w-3xl text-3xl font-bold sm:text-4xl">
+        Des outils utilisés par des milliers d'étudiants et d'enseignants.
+      </h2>
+      <p class="mt-5 max-w-prose text-lg text-muted">
+        Directeur adjoint de l'IUT de Troyes en charge de l'innovation pédagogique et de la transformation numérique
+        depuis 2021, référent du groupe de travail IA de l'ADIUT depuis octobre 2026, je conçois les outils que mes
+        collègues utilisent au quotidien.
+      </p>
+      <dl class="mt-10 grid gap-8 border-t border-line pt-8 md:grid-cols-3">
+        <div v-for="f in figures" :key="f.label">
+          <dt class="sr-only">{{ f.label }}</dt>
+          <dd>
+            <span class="font-display text-5xl font-extrabold">{{ f.value }}</span>
+            <span class="mt-2 block text-muted">{{ f.label }}</span>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
     <!-- Réalisations -->
     <section>
       <SectionHeading eyebrow="Réalisations" title="Des outils ouverts, du terrain à la recherche">
@@ -148,6 +170,12 @@ const researchAreas: ResearchArea[] = [
       "Ma thèse portait sur l'aide à la décision et la coopération homme-machine dans le contrôle du trafic aérien. Je la prolonge par les modèles de données et, côté enseignement, par la découverte de l'automatique avec HOME I/O et FACTORY I/O.",
     icon: CircleStackIcon
   }
+]
+
+const figures = [
+  { value: '4 000', label: "étudiants suivis dans l'intranet des IUT de Troyes et de Reims-Châlons-Charleville" },
+  { value: '9 600', label: 'pages de programmes BUT générées pour 24 spécialités avec ORéBUT' },
+  { value: '170', label: 'formations et 350 parcours collectés et publiés avec ORéOF' }
 ]
 
 const focusAreas = [

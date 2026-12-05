@@ -84,6 +84,23 @@
         Aucun cours ne correspond à ces filtres.
       </p>
     </section>
+
+    <section aria-labelledby="peda-title">
+      <p class="eyebrow">Pédagogie</p>
+      <h2 id="peda-title" class="mt-2 max-w-3xl text-3xl font-bold sm:text-4xl">Enseigner le web comme on le pratique.</h2>
+      <p class="mt-5 max-w-prose text-lg text-muted">
+        80&#8239;% de mes heures sont en BUT MMI, de la première à la troisième année, du PHP et de la programmation
+        orientée objet à Symfony et Vue.js, avec une intervention en BUT Informatique (.NET) et en formation passerelle.
+        Je suis l'auteur et le référent de plus de 60&#8239;% de mes enseignements.
+      </p>
+      <div class="mt-10 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <article v-for="a in pedagogie" :key="a.title" class="space-y-3">
+          <h3 class="text-xl font-bold">{{ a.title }}</h3>
+          <p class="text-muted">{{ a.description }}</p>
+          <p v-if="a.href"><ExtLink :href="a.href" class="link">{{ a.linkLabel }}</ExtLink></p>
+        </article>
+      </div>
+    </section>
   </div>
 </template>
 
@@ -99,6 +116,38 @@ interface Course {
   semestre: number
   url: string
 }
+
+interface Pedagogie {
+  title: string
+  description: string
+  href?: string
+  linkLabel?: string
+}
+
+const pedagogie: Pedagogie[] = [
+  {
+    title: 'Des cours open source',
+    description:
+      "Mes supports sont publiés en ligne et sur GitHub. Environ 40\u202f% sont réécrits chaque année pour suivre l'évolution des langages, des pratiques et des attentes des étudiants.",
+    href: 'https://cours.davidannebicque.fr',
+    linkLabel: 'cours.davidannebicque.fr'
+  },
+  {
+    title: 'Pratiquer plutôt que réciter',
+    description:
+      "Cours magistraux interactifs avec quiz et exercices, évaluations centrées sur la mise en pratique, SAE et projets encadrés. Une SAE de dataviz, co-construite avec l'association Latitudes, a vu des réalisations étudiantes récompensées au niveau national et publiées sur data.gouv.fr."
+  },
+  {
+    title: 'Accessibilité, qualité web, éco-conception',
+    description:
+      "Trois enjeux au cœur de mes enseignements de développement web. J'ai passé la certification Qualité Web d'Opquast, et je participe aux échanges de la communauté PHP (AFUP)."
+  },
+  {
+    title: "L'IA en formation",
+    description:
+      "Avec des collègues, j'expérimente pour repenser les cours, les évaluations et la place de l'IA. J'anime des conférences et des ateliers de sensibilisation depuis 2025, et la « bataille de l'IA » avec Latitudes."
+  }
+]
 
 const courses: Course[] = coursesData.courses
 const searchQuery = ref('')

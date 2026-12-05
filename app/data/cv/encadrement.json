@@ -1,0 +1,36 @@
+{
+  "theses": [
+    {
+      "doctorant": "Mathieu Roisin",
+      "titre": "Méthodes et outils pour la commande et la reconfiguration des systèmes cyber-physiques de production",
+      "cadre": "Projet ANR DT4CPS",
+      "direction": "B. Riera (CReSTIC) et P.-A. Yvars (Quartz, ISAE-SupMéca)",
+      "periode": "Depuis oct. 2024",
+      "statut": "En cours"
+    },
+    {
+      "doctorant": "Arthur Gambo",
+      "titre": "Le jumeau numérique pour la construction des connaissances, l'apprentissage et le développement des pratiques professionnelles en transition industrielle",
+      "cadre": "Projet DemoES DeMETeRE (PIA4)",
+      "direction": "B. Riera (CReSTIC) et F. Emprin (IREM-CEREP)",
+      "periode": "Depuis nov. 2024",
+      "statut": "En cours"
+    },
+    {
+      "doctorant": "Dimitri Renard",
+      "titre": "Monitoring avancé des systèmes de production intégrant Digital Twin et Machine Learning : cas d'application industriels OTPaaS",
+      "cadre": "Thèse CIFRE avec Prosyst",
+      "direction": "B. Riera, co-encadrement R. Saddem",
+      "periode": "2023 - 2025",
+      "statut": "Soutenue le 16 décembre 2025"
+    },
+    {
+      "doctorant": "Yuhan Chen",
+      "titre": "Conception et propagation des modèles de données industrielles structurées",
+      "cadre": "Thèse CIFRE avec Renault Group",
+      "direction": "A. Philippot, co-encadrement V. Carré-Ménétrier",
+      "periode": "2020 - 2023",
+      "statut": "Soutenue le 11 mai 2023"
+    }
+  ]
+}

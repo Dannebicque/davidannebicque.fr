@@ -5,7 +5,7 @@
       "kind": "Applications",
       "category": "Gestion pédagogique",
       "featured": true,
-      "description": "Suivi pédagogique des départements d'IUT : étudiants, notes, absences, conventions et accompagnement. Centralise les données et simplifie le quotidien des équipes.",
+      "description": "Intranet des IUT de Troyes et de Reims-Châlons-Charleville : suivi des notes et des absences, emplois du temps, conventions de stage, questionnaires qualité. Utilisé par environ 4 000 étudiants et plus de 400 personnels. Développé depuis 2012.",
       "stack": [
         "Symfony",
         "Vue.js",
@@ -14,23 +14,39 @@
       "url": "https://github.com/Dannebicque/intranetV3"
     },
     {
+      "title": "uniServices",
+      "kind": "Applications",
+      "category": "Intranet des IUT, nouvelle génération",
+      "status": "Préversion",
+      "description": "Prochaine version de l'intranet : emplois du temps, questionnaires qualité, suivi des stages et portfolios des étudiants. Développée avec une collègue recrutée à l'issue de son alternance, disponible en open source.",
+      "stack": [
+        "Intranet",
+        "Portfolio",
+        "Open source"
+      ],
+      "url": "https://github.com/IUTTroyes/uniServices",
+      "featured": false
+    },
+    {
       "title": "ORéOF",
       "kind": "Applications",
       "category": "Offres de formation",
       "featured": true,
-      "description": "Création, validation et publication des offres de formation de l'enseignement supérieur, avec traçabilité des étapes.",
+      "description": "Collecte, validation et publication de l'offre de formation de l'Université de Reims Champagne-Ardenne pour l'accréditation 2024-2028 : plus de 170 formations et 350 parcours, comparaison entre années, alimentation du site web de l'université.",
       "stack": [
         "Symfony",
         "Workflow",
         "Interface admin"
       ],
-      "url": "https://github.com/OReOF-URCA/oreof"
+      "url": "https://github.com/OReOF-URCA/oreof",
+      "site": "https://oreof.univ-reims.fr",
+      "siteLabel": "Voir l'outil"
     },
     {
-      "title": "redigeTonBut",
+      "title": "ORéBUT",
       "kind": "Applications",
       "category": "Collaboration pédagogique",
-      "description": "Application de rédaction des référentiels de compétences et des programmes nationaux des 24 spécialités du BUT.",
+      "description": "Outil de rédaction des programmes nationaux du BUT, utilisé par plus de 500 collègues : programmes des 24 spécialités (9 600 pages) générés en quelques minutes au format attendu par la DGESIP. Évolue pour les programmes de 2027.",
       "stack": [
         "Symfony",
         "Collaboration",
@@ -199,14 +215,16 @@
       "title": "WWC · World Wide Company",
       "kind": "Jeux & prototypes",
       "category": "Jeu sérieux",
-      "description": "Jeu de gestion d'entreprise en ligne : les étudiants prennent des décisions économiques, marketing et opérationnelles.",
+      "description": "Jeu d'entreprise en ligne pour la formation à l'entreprise, adapté à une agence web ou de communication : les étudiants prennent des décisions économiques, marketing et opérationnelles, et le jeu évolue chaque année avec leurs retours.",
       "stack": [
         "Simulation",
         "Pédagogie",
         "Données"
       ],
       "url": "https://github.com/Dannebicque/wwc",
-      "featured": false
+      "featured": false,
+      "site": "https://wwc.davidannebicque.ovh/",
+      "siteLabel": "Voir le jeu"
     },
     {
       "title": "Market Tycoon",
@@ -220,6 +238,34 @@
         "Phaser 3"
       ],
       "url": "https://github.com/Dannebicque/marketTycoon",
+      "featured": false
+    },
+    {
+      "title": "Scratch pour FACTORY I/O et HOME I/O",
+      "kind": "Outils & bibliothèques",
+      "category": "Automatique · Pédagogie",
+      "description": "Version modifiée de Scratch 3 qui pilote une chaîne de production dans FACTORY I/O ou une maison domotisée dans HOME I/O, pour initier à la programmation et apprendre par l'erreur. Fait l'objet d'une publication.",
+      "stack": [
+        "Scratch",
+        "FACTORY I/O",
+        "HOME I/O"
+      ],
+      "site": "https://crestic-scratch3.univ-reims.fr/",
+      "siteLabel": "Voir l'outil",
+      "featured": false
+    },
+    {
+      "title": "Générateur de canevas pour automates",
+      "kind": "Outils & bibliothèques",
+      "category": "Automatique · Jumeau numérique",
+      "description": "Application web qui convertit la configuration d'une scène FACTORY I/O en canevas CODESYS ou Schneider Electric (formats XEF, PLCopen) pour pré-configurer les TP d'automates programmables. Valorisée dans le projet ET-LIOS.",
+      "stack": [
+        "PLCopen",
+        "CODESYS",
+        "FACTORY I/O"
+      ],
+      "site": "https://crestic-fiotoplcmdb.univ-reims.fr/canvas_generator.php",
+      "siteLabel": "Voir l'outil",
       "featured": false
     }
   ]

@@ -2,23 +2,22 @@
   "formations": [
     {
       "annee": "2010",
-      "titre": "Doctorat en Automatique et informatique industrielle",
+      "titre": "Doctorat en génie électrique et informatique industrielle",
       "etablissement": "Université de Valenciennes et du Hainaut-Cambrésis",
-      "description": "Sujet de thèse : 'Apport de l’aide à la décision à la coopération Homme-Machine : Application au contrôle du trafic aérien'"
+      "description": "Thèse : « De l'aide à la décision à la coopération Homme-Machine : Application au contrôle du trafic aérien », dirigée par P. Millot et S. Debernard, encadrée par I. Crévits (LAMIH), en collaboration avec la DGAC."
     },
     {
       "annee": "2006",
       "titre": "DEA en Automatique",
       "etablissement": "Université de Valenciennes et du Hainaut-Cambrésis",
-      "description": "Spécialisation en développement web et systèmes d'information"
+      "description": "Algorithme d'apprentissage et d'adaptation en temps réel de la répartition entre moteur électrique et moteur thermique d'un véhicule hybride."
     },
     {
       "annee": "2005",
       "titre": "Ingénieur Maître en GEII",
       "etablissement": "Université de Valenciennes et du Hainaut-Cambrésis",
-      "description": "IUP GEII, Institut Universitaire Professionnalisé"
+      "description": "Parcours coopération et interactions homme-machine. Stage de 6 mois à l'institut Fraunhofer (Stuttgart) : modélisation UML d'un procédé de fabrication de wafers."
     },
-  
     {
       "annee": "2004",
       "titre": "Licence en GEII",

@@ -2,40 +2,71 @@
   "experiences": [
     {
       "periode": "2011 - Présent",
-      "poste": "Maître de conférences",
-      "etablissement": "IUT de Troyes - Université de Reims Champagne-Ardenne",
+      "poste": "Maître de conférences (61e section)",
+      "etablissement": "IUT de Troyes · CReSTIC, Université de Reims Champagne-Ardenne",
+      "description": "Enseignement du développement web en BUT MMI, recherche en automatique et informatique industrielle au CReSTIC.",
       "responsabilites": [
         {
-          "titre": "Directeur Adjoint | IUT de Troyes",
+          "titre": "Référent du GT IA de l'ADIUT",
+          "periode": "Oct. 2026 - Présent"
+        },
+        {
+          "titre": "Directeur adjoint de l'IUT de Troyes · innovation pédagogique et transformation numérique",
           "periode": "2021 - Présent"
         },
-         {
-          "titre": "Secrétaire CPN MMI",
+        {
+          "titre": "Référent des Cordées de la réussite de l'IUT de Troyes",
           "periode": "2022 - Présent"
         },
         {
-          "titre": "PACD MMI",
+          "titre": "Secrétaire de la CPN InfoCom / MMI / Carrières sociales",
+          "periode": "2024 - Présent"
+        },
+        {
+          "titre": "Secrétaire de l'ACD MMI",
+          "periode": "2022 - Présent"
+        },
+        {
+          "titre": "Membre titulaire de la CPN InfoCom / MMI / Carrières sociales",
+          "periode": "2022 - 2024"
+        },
+        {
+          "titre": "Membre élu du conseil d'administration de l'URCA",
+          "periode": "2020 - 2024"
+        },
+        {
+          "titre": "Ambassadeur DD&RS de l'URCA",
+          "periode": "2022 - 2024"
+        },
+        {
+          "titre": "Membre élu du conseil de laboratoire du CReSTIC",
+          "periode": "2021 - 2023"
+        },
+        {
+          "titre": "Président de l'Assemblée des chefs de département MMI (PACD)",
           "periode": "2018 - 2022"
         },
         {
-          "titre": "Chef de département BUT MMI  | IUT de Troyes",
+          "titre": "Chef de département DUT puis BUT MMI | IUT de Troyes",
           "periode": "2015 - 2021"
         },
         {
-          "titre": "Directeur des études BUT MMI  | IUT de Troyes",
+          "titre": "Directeur des études DUT SRC | IUT de Troyes",
           "periode": "2012 - 2015"
         }
       ]
     },
     {
       "periode": "2010 - 2011",
-      "poste": "Post-Doc",
-      "etablissement": "Université de Reims Champagne-Ardenne"
+      "poste": "Post-doctorat",
+      "etablissement": "CReSTIC, Université de Reims Champagne-Ardenne",
+      "description": "Logiciel de simulation d'automate programmable programmé en GRAFCET, connecté à des parties opératives simulées."
     },
     {
       "periode": "2006 - 2010",
-      "poste": "Ingénieur d'étude - Doctorant",
-      "etablissement": "Université de Valenciennes et du Hainaut Cambrésis, LAMIH"
+      "poste": "Doctorant",
+      "etablissement": "Université de Valenciennes et du Hainaut-Cambrésis, LAMIH",
+      "description": "Thèse sur l'aide à la décision et la coopération homme-machine appliquées au contrôle du trafic aérien, en collaboration avec la DGAC. Demi-ATER en 2009-2010."
     }
   ]
 }

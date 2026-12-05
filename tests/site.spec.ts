@@ -77,7 +77,7 @@ test('les filtres des réalisations sont utilisables au clavier', async ({ page 
   await page.goto('/realisations/')
   await hydrated(page)
   const status = page.getByRole('status')
-  await expect(status).toContainText('16 projets')
+  await expect(status).toContainText('19 projets')
   await page.getByRole('radio', { name: /Sites/ }).focus()
   await page.keyboard.press('Space')
   await expect(status).toContainText('3 projets')
@@ -100,6 +100,14 @@ test('le formulaire de contact est déclaré pour Netlify avec un antispam', asy
   await expect(form.locator('input[name=form-name]')).toHaveValue('contact')
   for (const name of ['nom', 'email', 'message']) await expect(form.locator(`[name=${name}]`)).toHaveAttribute('required', '')
   await expect(page.getByLabel(/Nom/)).toHaveAttribute('autocomplete', 'name')
+})
+
+test('le CV mentionne les responsabilités récentes, l\'encadrement doctoral et le rayonnement', async ({ page }) => {
+  await page.goto('/cv/')
+  const gt = page.locator('li li').filter({ hasText: "Référent du GT IA de l'ADIUT" })
+  await expect(gt).toContainText('Oct. 2026 - Présent')
+  await expect(page.getByRole('heading', { name: 'Encadrement doctoral' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /Expert étranger pour la HES-SO/ })).toBeVisible()
 })
 
 test('la page 404 renvoie le bon statut', async ({ page }) => {

@@ -22,7 +22,7 @@
           {{ project.siteLabel || 'Voir le site' }}<span class="sr-only"> de {{ project.title }}</span>
         </ExtLink>
       </li>
-      <li>
+      <li v-if="project.url">
         <ExtLink :href="project.url" class="link whitespace-nowrap">
           Code source<span class="sr-only"> de {{ project.title }}</span>
         </ExtLink>
@@ -38,7 +38,7 @@ export interface Project {
   category: string
   description: string
   stack: string[]
-  url: string
+  url?: string
   site?: string
   siteLabel?: string
   status?: string
