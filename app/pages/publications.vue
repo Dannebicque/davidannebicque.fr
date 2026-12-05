@@ -36,7 +36,12 @@
                   <template v-else>{{ author }}</template><template v-if="i < pub.authors.length - 1">, </template>
                 </template>
               </p>
-              <p v-if="pub.venue" class="mt-1 text-sm italic text-muted">{{ pub.venue }}</p>
+              <p v-if="pub.venue || pub.details || pub.doi" class="mt-1 text-sm text-muted">
+                <span v-if="pub.venue" class="italic">{{ pub.venue }}</span><template v-if="pub.venue && pub.details">, </template>{{ pub.details }}<template v-if="pub.doi">
+                  ·
+                  <ExtLink :href="`https://doi.org/${pub.doi}`" class="link">DOI<span class="sr-only"> de {{ pub.title }}</span></ExtLink>
+                </template>
+              </p>
             </li>
           </ul>
         </section>
@@ -51,6 +56,8 @@ interface Publication {
   title: string
   authors: string[]
   venue: string
+  details: string
+  doi: string
   year: string
   url: string
   type: string
