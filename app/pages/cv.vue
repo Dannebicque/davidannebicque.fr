@@ -1,7 +1,7 @@
 <template>
   <div class="space-y-20 sm:space-y-28 print:space-y-8">
     <PageHero eyebrow="Curriculum vitae" title="Parcours académique, responsabilités et expertise web.">
-      Un parcours construit entre enseignement supérieur, pilotage pédagogique, recherche en automatique et industrie 4.0
+      Un parcours construit entre enseignement supérieur, pilotage pédagogique, recherche en automatique au CReSTIC
       et développement d'applications web.
       <template #extra>
         <p class="print:hidden">
