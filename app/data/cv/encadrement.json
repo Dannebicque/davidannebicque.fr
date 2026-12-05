@@ -31,6 +31,14 @@
       "direction": "A. Philippot, co-encadrement V. Carré-Ménétrier",
       "periode": "2020 - 2023",
       "statut": "Soutenue le 11 mai 2023"
+    },
+    {
+      "doctorant": "Raphaël Coupat",
+      "titre": "Méthodologie pour les études d'automatisation et la génération automatique de programmes Automates Programmables Industriels sûrs de fonctionnement. Application aux équipements d'alimentation des lignes électrifiées",
+      "cadre": "Thèse CIFRE entre la SNCF (Direction de l'Ingénierie) et le CReSTIC",
+      "direction": "B. Riera, co-encadrement A. Philippot et M.-A. Burette (SNCF)",
+      "periode": "2014",
+      "statut": "Soutenue le 27 novembre 2014"
     }
   ]
 }

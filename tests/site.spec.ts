@@ -107,6 +107,7 @@ test('le CV mentionne les responsabilités récentes, l\'encadrement doctoral et
   const gt = page.locator('li li').filter({ hasText: "Référent du GT IA de l'ADIUT" })
   await expect(gt).toContainText('Oct. 2026 - Présent')
   await expect(page.getByRole('heading', { name: 'Encadrement doctoral' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /Méthodologie pour les études d'automatisation/ })).toBeVisible()
   await expect(page.getByRole('heading', { name: /Expert étranger pour la HES-SO/ })).toBeVisible()
 })
 
