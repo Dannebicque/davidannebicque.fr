@@ -1,0 +1,151 @@
+{
+  "filRouge": [
+    "Une question revient dans toutes mes recherches : comment aider un humain à décider, à concevoir ou à apprendre au sein d'un système automatisé, avec des données fiables et une commande dont on sait qu'elle est sûre ? Elle date de ma thèse (LAMIH, 2010), consacrée à l'aide à la décision coopérative pour des contrôleurs aériens : décrire leur processus décisionnel à trois niveaux (stratégique, tactique, opérationnel), recueillir leurs critères et leurs préférences avec des contrôleurs professionnels, puis concevoir des outils d'aide adaptés à leurs habitudes de travail.",
+    "Je l'ai ensuite déplacée vers l'automatique, au CReSTIC, où je suis arrivé en 2010 comme post-doctorant pour développer un simulateur d'automate programmable programmé en GRAFCET. Le fil s'est tissé au fil des thèses que j'encadre : fiabiliser le code des automates (SNCF), donner du sens aux données échangées entre systèmes (Renault), brancher un jumeau numérique sur des installations existantes (Prosyst), synthétiser des contrôleurs corrects par construction (projet ANR DT4CPS) et faire du jumeau numérique un outil d'apprentissage (DeMETeRE).",
+    "Je m'inscris dans l'équipe Numérique et Société du CReSTIC. Mes travaux y ont un point commun : mettre le résultat de la recherche entre les mains de ceux qui l'utilisent, automaticiens, techniciens ou étudiants. D'où mes outils : un éditeur de GRAFCET, des passerelles entre FACTORY I/O, HOME I/O et les environnements de programmation d'automates, un Scratch qui pilote une chaîne de production."
+  ],
+  "chrono": [
+    {
+      "periode": "2006 - 2010",
+      "titre": "Thèse au LAMIH",
+      "texte": "Aide à la décision et coopération homme-machine, application au contrôle du trafic aérien, en collaboration avec la DGAC."
+    },
+    {
+      "periode": "2010 - 2011",
+      "titre": "Post-doctorat au CReSTIC",
+      "texte": "Simulateur d'automate programmable programmé en GRAFCET ; accompagnement du projet régional EDUCASCOL contre l'échec scolaire à l'école primaire."
+    },
+    {
+      "periode": "2014",
+      "titre": "Thèse de Raphaël Coupat",
+      "texte": "Génération de code automate sûr de fonctionnement pour la SNCF (CIFRE)."
+    },
+    {
+      "periode": "2020 - 2023",
+      "titre": "Thèse de Yuhan Chen",
+      "texte": "Modèles de données industrielles : standardisation ou médiation (Renault, CIFRE)."
+    },
+    {
+      "periode": "2023 - 2025",
+      "titre": "Thèse de Dimitri Renard",
+      "texte": "Jumeau numérique et IA pour le suivi des systèmes de production (Prosyst, CIFRE)."
+    },
+    {
+      "periode": "Depuis 2024",
+      "titre": "Thèses de Mathieu Roisin et d'Arthur Gambo",
+      "texte": "Synthèse de contrôleurs corrects par construction (ANR DT4CPS) et jumeaux numériques pour l'apprentissage (DeMETeRE)."
+    }
+  ],
+  "axes": [
+    {
+      "id": "commande",
+      "titre": "Synthèse de contrôleurs corrects par construction",
+      "intro": "Garantir dès la conception qu'un programme d'automate respecte ses exigences de sécurité, sans changer le métier de ceux qui le programment. Les approches combinent théorie du contrôle supervisé, synthèse algébrique, programmation par contraintes et vérification formelle par model checking, depuis ma première thèse sur le sujet avec la SNCF. Le résultat attendu est un code lisible, conforme à l'IEC 61131-3 et généré à partir d'une spécification GRAFCET. J'explore aussi l'apprentissage par renforcement pour produire du code ST.",
+      "theses": [
+        "Mathieu Roisin",
+        "Raphaël Coupat"
+      ],
+      "publications": [
+        {
+          "titre": "From Algebraic Synthesis and GRAFCET to Logical Controller Design in ST Code (IEC 61131-3)",
+          "auteurs": "M. Roisin, D. Renard, D. Annebicque, B. Riera, P.-A. Yvars",
+          "lieu": "ICINCO 2025",
+          "href": "https://hal.science/hal-05361727"
+        },
+        {
+          "titre": "Complémentarité des approches extensive et intensive pour la synthèse de contrôleur logique correct par construction",
+          "auteurs": "M. Roisin, D. Annebicque, B. Riera, P.-A. Yvars",
+          "lieu": "Congrès annuel de la SAGIP, 2026",
+          "href": "https://hal.science/hal-05750463"
+        },
+        {
+          "titre": "Novel Supervisor-Based Architecture for Logic Controller Design",
+          "auteurs": "D. Renard, D. Annebicque, R. Saddem, B. Riera",
+          "lieu": "IFAC MIM 2025",
+          "href": "https://hal.science/hal-05189381"
+        }
+      ],
+      "outil": {
+        "label": "SFC Editor, éditeur et validateur de GRAFCET",
+        "to": "/realisations"
+      }
+    },
+    {
+      "id": "donnees",
+      "titre": "Données, jumeaux numériques et industrie 4.0",
+      "intro": "Relier le système réel à sa représentation numérique et faire circuler des données qui ont du sens. Faut-il standardiser ou médier ? Comment brancher un jumeau numérique sur une installation existante sans la refaire ? Comment s'appuyer sur des données réelles pour diagnostiquer une défaillance et aider l'opérateur ? Ces questions sont posées avec des industriels, Renault et Prosyst, et dans le projet ANR DT4CPS.",
+      "theses": [
+        "Dimitri Renard",
+        "Yuhan Chen"
+      ],
+      "publications": [
+        {
+          "titre": "From Sensors to Digital Twins toward an Iterative Approach for Existing Manufacturing Systems",
+          "auteurs": "D. Renard, R. Saddem, D. Annebicque, B. Riera",
+          "lieu": "Sensors, 2024",
+          "href": "https://hal.science/hal-04585537"
+        },
+        {
+          "titre": "Evaluation Methodology of Interoperability for the Industrial Domain: Standardization vs. Mediation",
+          "auteurs": "Y. Chen, D. Annebicque, A. Philippot, V. Carré-Ménétrier, T. Daneau",
+          "lieu": "Processes, 2023",
+          "href": "https://hal.science/hal-04074938"
+        }
+      ],
+      "outil": {
+        "label": "Générateur de canevas pour automates",
+        "to": "/realisations"
+      }
+    },
+    {
+      "id": "humain",
+      "titre": "L'humain et l'apprentissage",
+      "intro": "Mettre la simulation et le jumeau numérique au service de l'apprentissage, y compris par l'erreur : retour du système de simulation quand l'étudiant se trompe, aide supplémentaire dans les situations complexes. C'est le prolongement direct de ma thèse sur la coopération homme-machine. Cela passe par des outils en ligne et des plateformes comme HOME I/O et FACTORY I/O, avec des environnements adaptés à l'initiation (Scratch, App Inventor), et par la formation des futurs automaticiens aux jumeaux numériques et à la réalité virtuelle.",
+      "theses": [
+        "Arthur Gambo"
+      ],
+      "publications": [
+        {
+          "titre": "Enseigner les bases de la commande logique avec HOME I/O et Scratch 3.0",
+          "auteurs": "B. Riera, D. Annebicque, I. Moussa, A. Doucet, F. Emprin",
+          "lieu": "J3eA, 2023",
+          "href": "https://hal.science/hal-04271217"
+        },
+        {
+          "titre": "Introduction to Traceability and IoT with HOME I/O and MIT App Inventor",
+          "auteurs": "A. Gambo, B. Pettinelli, D. Renard, D. Annebicque, F. Emprin et al.",
+          "lieu": "IFAC ACE 2025",
+          "href": "https://hal.science/hal-05172697"
+        }
+      ],
+      "outil": {
+        "label": "Scratch pour FACTORY I/O et HOME I/O",
+        "to": "/realisations"
+      }
+    }
+  ],
+  "projets": [
+    {
+      "nom": "ANR DT4CPS",
+      "cadre": "Jumeaux numériques pour l'aide au pilotage des systèmes cyber-physiques (ANR-23-CE10-0010)",
+      "description": "Projet qui regroupe le CReSTIC, le DISP et QUARTZ. Je suis responsable d'un axe, ainsi que de la communication et du site web du projet, et j'encadre la thèse de Mathieu Roisin.",
+      "href": "https://anr.fr/Projet-ANR-23-CE10-0010",
+      "lien": "Fiche du projet sur anr.fr"
+    },
+    {
+      "nom": "DemoES DeMETeRE",
+      "cadre": "Projet lauréat du PIA4 DemoES, avec l'URCA",
+      "description": "Je représente l'IUT de Troyes, dont le département MMI participe comme département test, et j'encadre la thèse d'Arthur Gambo."
+    },
+    {
+      "nom": "ET-LIOS",
+      "cadre": "PIA3 « Hybridation des formations d'enseignement supérieur »",
+      "description": "Participation au sous-projet 2, module D : jumeau numérique et mise en service virtuelle pour la production automatisée. Le générateur de canevas pour automates y a été valorisé."
+    },
+    {
+      "nom": "OTPaaS",
+      "cadre": "Projet de l'entreprise Prosyst",
+      "description": "Cadre de la thèse CIFRE de Dimitri Renard, consacrée au suivi avancé des systèmes de production avec jumeau numérique et apprentissage automatique."
+    }
+  ]
+}

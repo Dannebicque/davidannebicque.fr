@@ -3,7 +3,7 @@
     "collect": {
       "startServerCommand": "node scripts/serve.mjs",
       "startServerReadyPattern": "Serveur statique",
-      "url": ["http://localhost:3101/", "http://localhost:3101/realisations/", "http://localhost:3101/cv/", "http://localhost:3101/contact/"],
+      "url": ["http://localhost:3101/", "http://localhost:3101/recherche/", "http://localhost:3101/realisations/", "http://localhost:3101/cv/", "http://localhost:3101/contact/"],
       "numberOfRuns": 2,
       "settings": { "chromeFlags": "--no-sandbox --headless=new" }
     },

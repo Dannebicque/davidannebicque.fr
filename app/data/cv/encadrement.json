@@ -6,7 +6,8 @@
       "cadre": "Projet ANR DT4CPS",
       "direction": "B. Riera (CReSTIC) et P.-A. Yvars (Quartz, ISAE-SupMéca)",
       "periode": "Depuis oct. 2024",
-      "statut": "En cours"
+      "statut": "En cours",
+      "resume": "Modéliser les problèmes de commande logique par intension et les résoudre par synthèse algébrique : les spécifications GRAFCET sont traduites en équations booléennes (outil BooG) pour générer automatiquement un code ST conforme à l'IEC 61131-3, avec reconfiguration en cas de panne."
     },
     {
       "doctorant": "Arthur Gambo",
@@ -14,7 +15,8 @@
       "cadre": "Projet DemoES DeMETeRE (PIA4)",
       "direction": "B. Riera (CReSTIC) et F. Emprin (IREM-CEREP)",
       "periode": "Depuis nov. 2024",
-      "statut": "En cours"
+      "statut": "En cours",
+      "resume": "Faire du jumeau numérique un levier d'innovation pédagogique : réalité virtuelle, métavers et objets connectés pour apprendre l'automatique, et former les automaticiens aux jumeaux numériques et à la programmation de procédés industriels (IEC 61499)."
     },
     {
       "doctorant": "Dimitri Renard",
@@ -22,7 +24,8 @@
       "cadre": "Thèse CIFRE avec Prosyst",
       "direction": "B. Riera, co-encadrement R. Saddem",
       "periode": "2023 - 2025",
-      "statut": "Soutenue le 16 décembre 2025"
+      "statut": "Soutenue le 16 décembre 2025",
+      "resume": "Brancher un jumeau numérique sur des systèmes de production existants, avec l'apport de l'IA pour le diagnostic et l'aide en cas de défaillance, et regrouper des méthodes formelles dans des outils simples d'usage pour les automaticiens."
     },
     {
       "doctorant": "Yuhan Chen",
@@ -30,7 +33,8 @@
       "cadre": "Thèse CIFRE avec Renault Group",
       "direction": "A. Philippot, co-encadrement V. Carré-Ménétrier",
       "periode": "2020 - 2023",
-      "statut": "Soutenue le 11 mai 2023"
+      "statut": "Soutenue le 11 mai 2023",
+      "resume": "Comparer standardisation (OPC UA) et médiation pour propager des modèles de données industrielles, à partir de la situation chez Renault, en s'intéressant au sens des données et aux ontologies."
     },
     {
       "doctorant": "Raphaël Coupat",
@@ -38,7 +42,8 @@
       "cadre": "Thèse CIFRE entre la SNCF (Direction de l'Ingénierie) et le CReSTIC",
       "direction": "B. Riera, co-encadrement A. Philippot et M.-A. Burette (SNCF)",
       "periode": "2014",
-      "statut": "Soutenue le 27 novembre 2014"
+      "statut": "Soutenue le 27 novembre 2014",
+      "resume": "Automatiser les études de conception du contrôle-commande des sous-stations électriques ferroviaires : génération des livrables et du code automate, et filtre de sécurité à base de contraintes logiques vérifié formellement (model checking UPPAAL)."
     }
   ]
 }
