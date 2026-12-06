@@ -2,7 +2,7 @@
   <header class="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur print:hidden">
     <div class="container-page flex h-16 items-center justify-between gap-4">
       <NuxtLink to="/" class="group flex flex-none items-center gap-3 whitespace-nowrap font-display text-lg font-bold" aria-label="David Annebicque, accueil">
-        <span class="h-7 w-7 -rotate-6 rounded-lg bg-surface transition motion-safe:group-hover:rotate-6" aria-hidden="true"></span>
+        <AppLogo class="h-6 w-auto" />
         <span>David Annebicque</span>
       </NuxtLink>
 

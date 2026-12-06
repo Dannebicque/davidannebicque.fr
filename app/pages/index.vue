@@ -28,9 +28,9 @@
         <div class="absolute inset-0 translate-x-3 translate-y-3 rotate-3 rounded-[2rem] bg-surface" aria-hidden="true"></div>
         <img
           :src="site.avatar"
-          alt="Portrait de David Annebicque"
-          width="295"
-          height="295"
+          alt="Logo « da_ » de David Annebicque"
+          width="512"
+          height="512"
           fetchpriority="high"
           class="relative aspect-square w-full rounded-[2rem] border-2 border-fg object-cover"
         />
@@ -212,7 +212,7 @@ useHead({
         '@type': 'Person',
         name: site.name,
         url: site.url,
-        image: `${site.url}/images/portrait.png`,
+        image: `${site.url}/images/avatar.png`,
         jobTitle: 'Maître de conférences',
         worksFor: { '@type': 'CollegeOrUniversity', name: 'IUT de Troyes, Université de Reims Champagne-Ardenne' },
         affiliation: { '@type': 'Organization', name: 'CReSTIC, Université de Reims Champagne-Ardenne' },

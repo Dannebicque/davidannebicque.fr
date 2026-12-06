@@ -61,6 +61,18 @@
   @apply font-semibold text-accent underline decoration-2 underline-offset-4 hover:decoration-surface;
 }
 
+/* Curseur du logo : clignote quelques fois au chargement (moins de 5 s, WCAG 2.2.2) puis reste fixe ; jamais si le visiteur réduit les animations. */
+@keyframes logo-blink {
+  50% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .logo-cursor {
+    animation: logo-blink 1.1s steps(1) 4;
+  }
+}
+
 @layer base {
   html {
     scroll-padding-top: 5.5rem;
