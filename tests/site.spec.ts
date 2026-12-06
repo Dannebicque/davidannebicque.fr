@@ -145,7 +145,7 @@ test('sitemap, robots et ressources statiques', async ({ request }) => {
   for (const p of ['/cv', '/contact', '/recherche', '/realisations', '/accessibilite']) expect(sitemap).toContain(`https://davidannebicque.fr${p}`)
   expect(sitemap).not.toContain('/merci')
   expect((await request.get('/robots.txt')).ok()).toBe(true)
-  for (const f of ['/og.png', '/david-annebicque-cv.pdf', '/images/portrait.png']) {
+  for (const f of ['/og.png', '/david-annebicque-cv.pdf', '/images/avatar.png', '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png', '/logo.svg', '/logo-dark.svg']) {
     expect((await request.get(f)).ok(), f).toBe(true)
   }
 })

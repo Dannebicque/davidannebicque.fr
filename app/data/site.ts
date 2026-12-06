@@ -5,7 +5,7 @@ export const site = {
   email: 'contact@davidannebicque.fr',
   linkedin: 'https://www.linkedin.com/in/davidannebicque/',
   github: 'https://github.com/Dannebicque',
-  avatar: '/images/portrait.png'
+  avatar: '/images/avatar.png'
 }
 
 export const navigation = [

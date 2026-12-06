@@ -2,7 +2,8 @@
   <footer class="border-t border-line">
     <div class="container-page grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
       <div>
-        <p class="font-display text-xl font-bold">{{ site.name }}</p>
+        <AppLogo class="h-6 w-auto" />
+        <p class="mt-3 font-display text-xl font-bold">{{ site.name }}</p>
         <p class="mt-2 max-w-sm text-muted">
           Enseignant-chercheur à l'IUT de Troyes. Je développe des outils open source pour l'enseignement supérieur.
         </p>
